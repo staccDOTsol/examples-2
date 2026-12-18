@@ -1,3 +1,3 @@
 use anchor_lang::prelude::declare_id;
 
-declare_id!("AczpjY2Lyku1YNAM1saMuPhQB4jcJZzffGf9ptstrJZM");
+declare_id!("CRrGhybmJf2ZDuFkiKqtu1y73uGTfFA77qVawveAQiP3");

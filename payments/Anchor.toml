@@ -3,16 +3,16 @@ seeds = false
 skip-lint = false
 
 [programs.localnet]
-payments = "AczpjY2Lyku1YNAM1saMuPhQB4jcJZzffGf9ptstrJZM"
+payments = "CRrGhybmJf2ZDuFkiKqtu1y73uGTfFA77qVawveAQiP3"
 
 [programs.devnet]
-payments = "AczpjY2Lyku1YNAM1saMuPhQB4jcJZzffGf9ptstrJZM"
+payments = "CRrGhybmJf2ZDuFkiKqtu1y73uGTfFA77qVawveAQiP3"
 
 [registry]
 url = "https://api.apr.dev"
 
 [provider]
-cluster = "localnet"
+cluster = "devnet"
 wallet = "~/.config/solana/id.json"
 
 [scripts]
